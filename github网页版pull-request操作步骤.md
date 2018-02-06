@@ -5,7 +5,7 @@
 
 ![image](https://github.com/maohuaming/Picture/blob/master/%E5%9B%BE%E7%89%871.jpg?raw=true)
 
-<center>图1 issues tab页</center>
+**<center>图1 issues tab页</center>**
 
 2.在issues列表中点击你想要处理的issue标题，进入issue详情页。
 
