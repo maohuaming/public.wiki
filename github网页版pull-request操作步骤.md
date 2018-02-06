@@ -45,7 +45,7 @@
 
 **<center>图9 committer指定assignee</center>**
 
-![image](https://images-cdn.shimo.im/ae1ZKYTPfH04OTEm/image.image/png!thumbnail)
+![image](https://images-cdn.shimo.im/TVSAE3riNmIx9qp8/image.blob!thumbnail)
 
 **<center>图10 committer打size lable和In progress标签</center>**
 
