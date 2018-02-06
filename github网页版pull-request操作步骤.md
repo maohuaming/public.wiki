@@ -2,16 +2,19 @@
 
 # 一、Issue的创建和标记
 1.点击【issues】，进入issue tab页，在issues列表中查看你想要处理的issue。这个issue可以是contributer或者committer创建，类型有需求/BUG/协作。
+
 ![image](https://github.com/maohuaming/Picture/blob/master/%E5%9B%BE%E7%89%871.jpg?raw=true)
 
 <center>图1 issues tab页</center>
 
 2.在issues列表中点击你想要处理的issue标题，进入issue详情页。
+
 ![image](https://images-cdn.shimo.im/YGmg2fl0jKcJhwkB/image.image/png!thumbnail)
 
 **<center>图2 issue列表</center>**
 
 ![image](https://images-cdn.shimo.im/F4VIxx1WQC0AKNzV/image.image/png!thumbnail)
+
 **<center>图3 issue详情页</center>**
 
 3.committer将issue标记为ICP，申请处理或者开发issue，在issue的comment中提交留言，申请格式如下：@committer 申请开发 Size：xx Deadline：yyyy-mm-dd
@@ -51,11 +54,13 @@
 1.开发者完成代码编写或者文档编写工作后，在repository上新建对应分支，对应的分支应该按照 类型/开发者-目的 命名。可取的类型包括：bugfix(修复BUG) feature(功能特性开发) doc(文档工作)。例如，ben7th 修正图表显示不正确的 bug，可以表示为：bugfix/ben7th-chart-error
 2.新建分支（branch）分三种情况。
 第一种：在分支列表创建分支。点击code tab页标签，点击【branch】在下拉列表中的文本框里输入需要创建分支的名称。
+
 ![image](https://images-cdn.shimo.im/YPXoflWBfnsDQvff/image.blob!thumbnail)
 
 **<center>图11 分支列表创建分支</center>**
 
 创建好分支后，开发者向对应分支上传文件或者在分支上新建文件继而编辑内容。
+
 ![image](https://images-cdn.shimo.im/CzgU4AuxOWkKSqnh/image.blob!thumbnail)
 
 **<center>图12 选择分支上传文件</center>**
@@ -75,6 +80,7 @@
 文件上传成功后，点击pull request标签页，创建pull request。pull request 包含的 commit 需要按照以下方式命名：
 bug 修改类：fix #<issue 编号> , <描述信息>
 开发工作类：for #<issue 编号> , <描述信息>
+
 ![image](https://images-cdn.shimo.im/VLGXk10lx6AfASZL/image.blob!thumbnail)
 
 **<center>图16 创建pull request</center>**
@@ -126,6 +132,7 @@ bug 修改类：fix #<issue 编号> , <描述信息>
 ![image](https://images-cdn.shimo.im/SPAV4Sao00c7eOzM/image.blob!thumbnail)
 
 **<center>图24  github首页</center>**
+
 如果没有账号就在页面注册，具体注册流程略过。如果有账号，则点击【sign in】进入登录页面。
 
 ![image](https://images-cdn.shimo.im/4rg2JHUsF8IZ2jQ4/image.blob!thumbnail)
@@ -133,21 +140,25 @@ bug 修改类：fix #<issue 编号> , <描述信息>
 **<center>图25 github登录页面</center>**
 
 2.登录github后，进入首页，首页如下图所示：
+
 ![image](https://images-cdn.shimo.im/fYfUkmdSiH8HsWVF/image.blob!thumbnail)
 
 **<center>图26 github登录后首页</center>**
 
 3.在Your repositories 列表中选择相关的repository点击进入。如果没有repository，则参考github文档创建一个。
+
 ![image](https://images-cdn.shimo.im/IQr21Nn08UAFngt7/image.blob!thumbnail)
 
 **<center>图27 选择repository</center>**
 
 Repository页面如图29所示：
+
 ![image](https://images-cdn.shimo.im/tHHG4vld9MAUH0sc/image.blob!thumbnail)
 
 **<center>图28 repository页面</center>**
 
 4.进入repository后，点击code标签页，创建develop分支。具体步骤和方法可参见github文档。
+
 ![image](https://images-cdn.shimo.im/ZolxeGX8wPESfmXF/image.blob!thumbnail)
 
 **<center>图29 code tab页</center>**
